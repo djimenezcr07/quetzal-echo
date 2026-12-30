@@ -1,0 +1,11 @@
+build/
+.gradle/
+run/
+out/
+.idea/
+.vscode/
+*.iml
+node_modules/
+dist/
+.env*
+*.log

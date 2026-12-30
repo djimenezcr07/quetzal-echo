@@ -1,0 +1,15 @@
+{
+  "item.quetzal_echo.plume": "Pluma de quetzal",
+  "quetzal_echo.launch": "Usar en suelo firme para impulsarte",
+  "quetzal_echo.return": "Agáchate y usa para volver · %s s · %s bloques",
+  "quetzal_echo.active": "Eco activo durante %s s",
+  "quetzal_echo.home": "Regresaste al eco",
+  "quetzal_echo.ground": "Necesitas suelo firme y espacio libre",
+  "quetzal_echo.stance": "Baja del vehículo o termina de planear, nadar o dormir",
+  "quetzal_echo.wait": "Nuevo impulso en %s s",
+  "quetzal_echo.missing": "No hay eco activo",
+  "quetzal_echo.expired": "El eco se desvaneció",
+  "quetzal_echo.world": "El eco pertenece a otra dimensión",
+  "quetzal_echo.distance": "Acércate a menos de 36 bloques del eco",
+  "quetzal_echo.obstructed": "Destino obstruido o inseguro"
+}

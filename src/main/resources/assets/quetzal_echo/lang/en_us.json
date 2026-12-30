@@ -1,0 +1,15 @@
+{
+  "item.quetzal_echo.plume": "Quetzal Plume",
+  "quetzal_echo.launch": "Use on solid ground to launch",
+  "quetzal_echo.return": "Sneak and use to return · %s s · %s blocks",
+  "quetzal_echo.active": "Echo active for %s s",
+  "quetzal_echo.home": "Returned to your echo",
+  "quetzal_echo.ground": "Find solid ground with clear space",
+  "quetzal_echo.stance": "Dismount or stop gliding, swimming or sleeping",
+  "quetzal_echo.wait": "Next launch in %s s",
+  "quetzal_echo.missing": "No active echo",
+  "quetzal_echo.expired": "Your echo faded",
+  "quetzal_echo.world": "The echo belongs to another dimension",
+  "quetzal_echo.distance": "Move within 36 blocks of your echo",
+  "quetzal_echo.obstructed": "Return point blocked or unsafe"
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "quetzal_echo",
+  "version": "${version}",
+  "name": "Quetzal Echo",
+  "description": "A cloud forest plume that remembers the place you launched from.",
+  "authors": [
+    "Danny Jiménez Palma"
+  ],
+  "contact": {
+    "sources": "https://github.com/djimenezcr07/quetzal-echo"
+  },
+  "license": "MIT",
+  "icon": "assets/quetzal_echo/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cr.djimenez.quetzal.QuetzalEcho"
+    ]
+  },
+  "depends": {
+    "fabric-api": ">=0.116.6",
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

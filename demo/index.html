@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#131128" />
+    <link rel="icon" href="./plume.png" />
+    <title>Quetzal Echo · Danny Jiménez</title>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="./"
+        ><img src="./plume.png" alt="" />Quetzal <b>Echo</b></a
+      ><span class="version">FABRIC 1.21.1</span>
+      <nav>
+        <button id="help">
+          <i data-lucide="book-open"></i
+          ><span data-es="Guía" data-en="Guide"></span></button
+        ><button id="lang">EN</button
+        ><a
+          class="download"
+          href="https://github.com/djimenezcr07/quetzal-echo/releases/download/v1.0.0/quetzal-echo-1.0.0.jar"
+          ><i data-lucide="download"></i
+          ><span data-es="Descargar mod" data-en="Download mod"></span
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <div id="stage">
+        <canvas aria-hidden="true"></canvas>
+        <div id="points"></div>
+        <section class="mission">
+          <div class="overline">
+            <span></span
+            ><span data-es="DESAFÍO WEB" data-en="WEB CHALLENGE"></span>
+          </div>
+          <h1 data-es="Islas del ocaso" data-en="Sunset Isles"></h1>
+          <p
+            data-es="Reúne los cuatro cristales y cruza el portal."
+            data-en="Collect four crystals and cross the portal."
+          ></p>
+        </section>
+        <div class="counter">
+          <i data-lucide="gem"></i><strong id="amount">0 / 4</strong>
+          <div></div>
+          <i data-lucide="wind"></i><strong id="moves">0</strong>
+        </div>
+        <div class="controls">
+          <button id="reset" aria-label="Reiniciar" title="Reiniciar">
+            <i data-lucide="rotate-ccw"></i></button
+          ><button id="sound" aria-label="Sonido"></button>
+        </div>
+        <div id="notice" role="status"></div>
+      </div>
+      <section class="hud">
+        <div class="ability">
+          <img src="./plume.png" alt="" />
+          <div>
+            <h2 data-es="Impulso" data-en="Launch"></h2>
+            <div class="track"><div></div></div>
+          </div>
+          <small id="charge"></small>
+        </div>
+        <div class="hint">
+          <i data-lucide="mouse-pointer-click"></i><span id="hint"></span>
+        </div>
+        <button id="echo">
+          <i data-lucide="undo-2"></i
+          ><span data-es="Volver al eco" data-en="Recall echo"></span
+          ><kbd id="time">Shift</kbd>
+        </button>
+      </section>
+    </main>
+    <footer>
+      <span>Danny Jiménez Palma · Costa Rica</span
+      ><small
+        data-es="Mod independiente, sin afiliación con Mojang o Microsoft."
+        data-en="Independent mod, unaffiliated with Mojang or Microsoft."
+      ></small
+      ><a href="https://github.com/djimenezcr07/quetzal-echo"
+        >GitHub <i data-lucide="arrow-up-right"></i
+      ></a>
+    </footer>
+    <dialog id="guide">
+      <button class="close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+      <h2 data-es="Guía de vuelo" data-en="Flight guide"></h2>
+      <p
+        data-es="En esta demostración 3D, toca una isla conectada o pulsa su número para volar. El impulso se recarga en 4 segundos. Las líneas indican saltos disponibles."
+        data-en="In this 3D demo, select a connected island or press its number to fly. Launch recharges in four seconds. Lines mark available jumps."
+      ></p>
+      <p
+        data-es="La isla 4 se queda sin viento. Usa Shift o Volver al eco antes de 12 segundos para conservar su cristal. Si se acaba el tiempo, volverás y tendrás que intentarlo de nuevo."
+        data-en="Island 4 has no wind. Use Shift or Recall echo within 12 seconds to keep its crystal. Otherwise you return and must try again."
+      ></p>
+      <h3>Minecraft Java 1.21.1</h3>
+      <p
+        data-es="Instala Fabric Loader 0.16.14 o superior, Fabric API 0.116.6 para 1.21.1 y el JAR del mod. Pon ambos archivos de mod en la carpeta mods. Usa Java 21."
+        data-en="Install Fabric Loader 0.16.14 or newer, Fabric API 0.116.6 for 1.21.1 and the mod JAR. Place both mod files in the mods folder. Use Java 21."
+      ></p>
+      <p
+        data-es="Con la pluma en mano, usa clic derecho desde suelo firme. Mira arriba para ganar altura. Agáchate y vuelve a usarla para regresar a un máximo de 36 bloques. Las islas y los cristales son exclusivos de la demo web."
+        data-en="Hold the plume and right-click on solid ground. Look up to gain height. Sneak and use again to return within 36 blocks. Islands and crystals are exclusive to this web demo."
+      ></p>
+      <h3 data-es="Receta de la pluma" data-en="Plume recipe"></h3>
+      <div class="recipe">
+        <pre>
+· E F
+· A E
+P · ·</pre>
+        <p
+          data-es="E · Esmeralda&#10;F · Pluma&#10;A · Fragmento de amatista&#10;P · Perla de ender"
+          data-en="E · Emerald&#10;F · Feather&#10;A · Amethyst shard&#10;P · Ender pearl"
+        ></p>
+      </div>
+      <a
+        href="https://github.com/djimenezcr07/quetzal-echo#installation"
+        data-es="Instalación y requisitos ↗"
+        data-en="Setup and requirements ↗"
+      ></a>
+    </dialog>
+    <dialog id="win">
+      <h2 data-es="¡Portal abierto!" data-en="Portal unlocked!"></h2>
+      <p id="score"></p>
+      <button
+        class="download"
+        id="again"
+        data-es="Volar de nuevo"
+        data-en="Fly again"
+      ></button>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
